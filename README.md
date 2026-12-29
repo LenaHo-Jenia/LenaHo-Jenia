@@ -57,26 +57,15 @@ I craft **intelligent systems** where **perception, reasoning, and motion** flow
 ## 🌠 Current Masterpiece
 
 <div align="center">
-
-| 🔬 | **Embodied AI** — Vision-Language-Action models |
-|:--:|:--|
-| 🤖 | **Autonomous Navigation** — SLAM + Planning in the wild |
-| 🧩 | **Modular Pipelines** — Perception → Reasoning → Control |
-
-</div>
-
-## 📊 The Canvas
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=LenaHo-Jenia&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=F472B6&text_color=E5E7EB" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LenaHo-Jenia&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=E5E7EB" height="170"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=LenaHo-Jenia&theme=radical&hide_border=true&background=0D1117&stroke=A78BFA&ring=F472B6&fire=FBBF24&currStreakLabel=A78BFA" height="170"/>
+  
+| | Research Area | Focus |
+|:---:|:---|:---|
+| 🔬 | **Embodied AI** | Vision-Language-Action models |
+| 🤖 | **Autonomous Navigation** | SLAM + Planning in the wild |
+| 🧩 | **Modular Pipelines** | Perception → Reasoning → Control |
 
 </div>
 
-## 🎴 The Gallery
 
 <div align="center">
 
